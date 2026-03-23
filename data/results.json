@@ -1,0 +1,42 @@
+[
+  {
+    "week": 1,
+    "homeTeam": "Browns",
+    "awayTeam": "Bengals",
+    "homeScore": 24,
+    "awayScore": 35,
+    "winner": "Bengals",
+    "recordedAt": "2026-03-23T04:11:22.572Z",
+    "recordedBy": "boshgondal"
+  },
+  {
+    "week": 1,
+    "homeTeam": "Eagles",
+    "awayTeam": "Cowboys",
+    "homeScore": 49,
+    "awayScore": 24,
+    "winner": "Eagles",
+    "recordedAt": "2026-03-23T04:12:06.518Z",
+    "recordedBy": "boshgondal"
+  },
+  {
+    "week": 1,
+    "homeTeam": "Rams",
+    "awayTeam": "Texans",
+    "homeScore": 7,
+    "awayScore": 35,
+    "winner": "Texans",
+    "recordedAt": "2026-03-23T04:12:31.825Z",
+    "recordedBy": "boshgondal"
+  },
+  {
+    "week": 1,
+    "homeTeam": "Bills",
+    "awayTeam": "Ravens",
+    "homeScore": 44,
+    "awayScore": 50,
+    "winner": "Ravens",
+    "recordedAt": "2026-03-23T13:25:49.050Z",
+    "recordedBy": "boshgondal"
+  }
+]
